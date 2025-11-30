@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nikesh Katuwal — Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <div id="scroll-progress"></div>
+
+  <header class="top-header">
+    <nav class="navbar">
+      <div class="logo">Nikesh Katuwal</div>
+
+      <button id="menu-button" class="menu-toggle" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle navigation">
+        ☰
+      </button>
+
+      <ul id="primary-navigation" class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="hero" class="hero">
+    <video autoplay loop muted playsinline id="video-background">
+      <source src="video/background.mp4" type="video/mp4" />
+    </video>
+
+    <div class="hero-center">
+      <h1 class="hero-title">Nikesh Katuwal</h1>
+      <p class="hero-sub">Frontend Developer & UI/UX Enthusiast</p>
+      <a class="cta" href="#projects">Explore Projects</a>
+    </div>
+  </section>
+
+  <main>
+
+    <section id="about" class="section about">
+      <div class="inner">
+        <h2>About Me</h2>
+        <p>Hello! I'm <strong>Nikesh</strong>, a frontend development student passionate about creating responsive, modern interfaces using HTML, CSS, JavaScript, Flexbox, and Grid.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <div class="inner">
+        <h2>Skills</h2>
+        <div class="skills-row">
+          <div class="skill">HTML5</div>
+          <div class="skill">CSS3</div>
+          <div class="skill">Flexbox & Grid</div>
+          <div class="skill">JavaScript (DOM)</div>
+          <div class="skill">Git & GitHub</div>
+          <div class="skill">Responsive Design</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="inner">
+        <h2>Projects</h2>
+        <p>Here are some sample project cards. Replace with your own.</p>
+
+        <div id="projects-grid" class="projects-grid">
+
+          <article class="project-card">
+            <img src="image/project.png" alt="Video Editing Project">
+            <h3>Video Editing Project</h3>
+            <p>Short video editing project using transitions, cuts and effects.</p>
+            <div class="project-actions">
+              <a href="#" class="btn">View</a>
+              <a href="#" class="btn ghost">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="assets/project2.jpg" alt="Portfolio UI">
+            <h3>Portfolio UI</h3>
+            <p>A modern responsive portfolio design using Grid & Flexbox.</p>
+            <div class="project-actions">
+              <a href="#" class="btn">View</a>
+              <a href="#" class="btn ghost">Source</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="assets/project3.jpg" alt="JavaScript Widget">
+            <h3>JavaScript Widget</h3>
+            <p>Small DOM-based widget demonstrating JS functionality.</p>
+            <div class="project-actions">
+              <a href="#" class="btn">View</a>
+              <a href="#" class="btn ghost">Source</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="inner">
+        <h2>Contact Me</h2>
+
+        <form id="contact-form" novalidate>
+          <label for="name">Your Name</label>
+          <input id="name" type="text" required placeholder="Enter your name">
+
+          <label for="email">Your Email</label>
+          <input id="email" type="email" required placeholder="you@example.com">
+
+          <label for="message">Message</label>
+          <textarea id="message" required placeholder="Write your message..."></textarea>
+
+          <div id="form-message"></div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn">Send Message</button>
+            <button type="reset" class="btn ghost">Reset</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Nikesh Katuwal — All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
